@@ -1,15 +1,42 @@
 import React, { useState } from 'react'
 import Navbar from './Components/Navbar'
+import Student from './Components/Student';
+import College from './Components/College';
+import Card from './Components/Card';
 
 function App() {
-
-  const name = 'yashji';
+  const cards = [
+    {
+      id: 1,
+      image: "https://picsum.photos/300/180",
+      title: "HTML & CSS",
+      description: "Learn HTML and CSS to create beautiful and responsive websites.",
+      buttonText: "Read More"
+    },
+    {
+      id: 2,
+      image: "https://picsum.photos/300/181",
+      title: "React JS",
+      description: "Learn React JS to build fast and interactive user interfaces.",
+      buttonText: "Read More"
+    }
+  ];
+  const namee = 'yashji';
   return (
     <>
       <Navbar />
       <div>
-        <h1>Hello React {name}</h1>
+        <h1>Hello React {namee}</h1>
       </div>
+      <Student name="yash" rollNo={12} />  {/* passing props to child components */}
+      <Student name={namee} />
+      <College name="IPS" add="indore" />
+
+      {/* passing array of objects to child components */}
+      {cards.map(function (elem) {
+        return <Card image={elem.image} title={elem.title} description={elem.description} buttonText={elem.buttonText} />
+      })}
+      {/* <Card /> */}
     </>
 
 
