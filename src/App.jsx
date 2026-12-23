@@ -4,6 +4,7 @@ import Student from './Components/Student';
 import College from './Components/College';
 import Card from './Components/Card';
 import ConditionalRender from './Components/ConditionalRender';
+import UseState from './Components/UseState';
 
 function App() {
   const cards = [
@@ -46,7 +47,8 @@ function App() {
       {/* conditional rendering */}
       <ConditionalRender age={18} license={false} />
 
-
+      {/* useState */}
+      <UseState />
     </>
 
 
