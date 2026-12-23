@@ -3,6 +3,7 @@ import Navbar from './Components/Navbar'
 import Student from './Components/Student';
 import College from './Components/College';
 import Card from './Components/Card';
+import ConditionalRender from './Components/ConditionalRender';
 
 function App() {
   const cards = [
@@ -32,11 +33,20 @@ function App() {
       <Student name={namee} />
       <College name="IPS" add="indore" />
 
-      {/* passing array of objects to child components */}
-      {cards.map(function (elem) {
-        return <Card image={elem.image} title={elem.title} description={elem.description} buttonText={elem.buttonText} />
-      })}
-      {/* <Card /> */}
+
+      <div style={{ backgroundColor: "red", display: "flex", gap: "20px" }}>
+        {/* passing array of objects to child components */}
+        {cards.map(function (elem) {
+          return <Card image={elem.image} title={elem.title} description={elem.description} buttonText={elem.buttonText} />
+        })}
+        {/* <Card /> */}
+      </div>
+
+
+      {/* conditional rendering */}
+      <ConditionalRender age={18} license={false} />
+
+
     </>
 
 
