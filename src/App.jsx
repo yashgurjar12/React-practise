@@ -6,6 +6,7 @@ import Card from './Components/Card';
 import ConditionalRender from './Components/ConditionalRender';
 import UseState from './Components/UseState';
 import FormHandling from './Components/FormHandling';
+import FormHandlerOptimized from './Components/FormHandlerOptimized';
 
 function App() {
   const cards = [
@@ -51,7 +52,8 @@ function App() {
       {/* useState */}
       <UseState />
 
-      <FormHandling />
+      {/* <FormHandling /> */}
+      <FormHandlerOptimized />
     </>
 
 

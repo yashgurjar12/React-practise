@@ -26,10 +26,11 @@ function FormHandlerOptimized() {
 
     return (
         <>
-            <div>
+            <div className='container'>
+                <h2>Login</h2>
                 <form onSubmit={submitHandler}>
 
-                    Name:
+                    <label >Name</label>
                     <input
                         name="name"
                         value={FormData.name}
@@ -39,7 +40,7 @@ function FormHandlerOptimized() {
                             handleChange}
                     />
 
-                    Password:
+                    <label >Password</label>
                     <input
                         name="password"
                         value={FormData.password}
@@ -49,7 +50,7 @@ function FormHandlerOptimized() {
                             handleChange}
                     />
 
-                    <button type="submit">Submit</button>
+                    <button type="submit" id='Login button'>Login</button>
 
                 </form>
             </div>
