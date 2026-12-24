@@ -5,6 +5,7 @@ import College from './Components/College';
 import Card from './Components/Card';
 import ConditionalRender from './Components/ConditionalRender';
 import UseState from './Components/UseState';
+import FormHandling from './Components/FormHandling';
 
 function App() {
   const cards = [
@@ -49,6 +50,8 @@ function App() {
 
       {/* useState */}
       <UseState />
+
+      <FormHandling />
     </>
 
 
