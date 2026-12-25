@@ -7,6 +7,7 @@ import ConditionalRender from './Components/ConditionalRender';
 import UseState from './Components/UseState';
 import FormHandling from './Components/FormHandling';
 import FormHandlerOptimized from './Components/FormHandlerOptimized';
+import LocalStorage from './Components/LocalStorage';
 
 function App() {
   const cards = [
@@ -54,6 +55,10 @@ function App() {
 
       {/* <FormHandling /> */}
       <FormHandlerOptimized />
+
+
+      {/* Local Storage and useState : Ex: theme toggle */}
+      <LocalStorage />
     </>
 
 
