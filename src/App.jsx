@@ -8,6 +8,7 @@ import UseState from './Components/UseState';
 import FormHandling from './Components/FormHandling';
 import FormHandlerOptimized from './Components/FormHandlerOptimized';
 import LocalStorage from './Components/LocalStorage';
+import DataFetching from './Components/DataFetching';
 
 function App() {
   const cards = [
@@ -59,6 +60,10 @@ function App() {
 
       {/* Local Storage and useState : Ex: theme toggle */}
       <LocalStorage />
+
+
+      {/* useEffect example with data fetching */}
+      <DataFetching />
     </>
 
 
