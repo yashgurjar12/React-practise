@@ -10,6 +10,7 @@ import FormHandlerOptimized from './Components/FormHandlerOptimized';
 import LocalStorage from './Components/LocalStorage';
 import DataFetching from './Components/DataFetching';
 import Axioss from './Components/Axioss';
+import UseEffect from './Components/UseEffect';
 
 function App() {
   const cards = [
@@ -68,9 +69,11 @@ function App() {
 
 
       {/* Axios example with data fetching */}
-      <Axioss />
+      {/* <Axioss /> */}
 
 
+      {/* useEffect hook example */}
+      <UseEffect />
     </>
 
 
