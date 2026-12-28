@@ -74,6 +74,9 @@ function App() {
 
       {/* useEffect hook example */}
       <UseEffect />
+
+
+      {/* React Router dom */}
     </>
 
 
