@@ -76,7 +76,10 @@ function App() {
       <UseEffect />
 
 
-      {/* React Router dom */}
+      {/* React Router dom:- react-02 folder me  */}
+
+      {/* Prop Drilling: means passing data unnecessarily between components , it's solution is Context API*/}
+
     </>
 
 
