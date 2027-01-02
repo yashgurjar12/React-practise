@@ -1,8 +1,15 @@
 import React from 'react'
+import { useContext } from 'react'
+import { MyContext } from './MoneyContext'
 
-function People(props) {
+function People() {
+    // console.log("context ", useContext(MyContext))
+    const { money } = useContext(MyContext)
     return (
-        <div>People recieve money of ={props.money} </div>
+        <>
+            <div>People recieve money = {money}</div>
+
+        </>
     )
 }
 
