@@ -11,6 +11,7 @@ import LocalStorage from './Components/LocalStorage';
 import DataFetching from './Components/DataFetching';
 import Axioss from './Components/Axioss';
 import UseEffect from './Components/UseEffect';
+import CentralGov from './Components/CentralGov';
 
 function App() {
   const cards = [
@@ -79,7 +80,10 @@ function App() {
       {/* React Router dom:- react-02 folder me  */}
 
       {/* Prop Drilling: means passing data unnecessarily between components , it's solution is Context API*/}
+      {/* ex of prop drilling: suppose central gov want to send money to people , but the system follows heirarchy means central->state->people, passing money unnecessarily to state here , is ex of prop drilling */}
+      <CentralGov />
 
+      {/*UseContext and toolkit like redux helps to solve this problem*/}
     </>
 
 
